@@ -1,0 +1,375 @@
+Person ID,Gender,Age,Occupation,Sleep Duration,Quality of Sleep,Physical Activity Level,Stress Level,BMI Category,Blood Pressure,Heart Rate,Daily Steps,Sleep Disorder,Systolic_BP,Diastolic_BP,Stress_Group,Stress_Binary
+1,Male,27,Software Engineer,6.1,6,42,6,Overweight,126/83,77,4200,None,126,83,High Stress (6-8),1
+2,Male,28,Doctor,6.2,6,60,8,Normal,125/80,75,10000,None,125,80,High Stress (6-8),1
+3,Male,28,Doctor,6.2,6,60,8,Normal,125/80,75,10000,None,125,80,High Stress (6-8),1
+4,Male,28,Sales Representative,5.9,4,30,8,Obese,140/90,85,3000,Sleep Apnea,140,90,High Stress (6-8),1
+5,Male,28,Sales Representative,5.9,4,30,8,Obese,140/90,85,3000,Sleep Apnea,140,90,High Stress (6-8),1
+6,Male,28,Software Engineer,5.9,4,30,8,Obese,140/90,85,3000,Insomnia,140,90,High Stress (6-8),1
+7,Male,29,Teacher,6.3,6,40,7,Obese,140/90,82,3500,Insomnia,140,90,High Stress (6-8),1
+8,Male,29,Doctor,7.8,7,75,6,Normal,120/80,70,8000,None,120,80,High Stress (6-8),1
+9,Male,29,Doctor,7.8,7,75,6,Normal,120/80,70,8000,None,120,80,High Stress (6-8),1
+10,Male,29,Doctor,7.8,7,75,6,Normal,120/80,70,8000,None,120,80,High Stress (6-8),1
+11,Male,29,Doctor,6.1,6,30,8,Normal,120/80,70,8000,None,120,80,High Stress (6-8),1
+12,Male,29,Doctor,7.8,7,75,6,Normal,120/80,70,8000,None,120,80,High Stress (6-8),1
+13,Male,29,Doctor,6.1,6,30,8,Normal,120/80,70,8000,None,120,80,High Stress (6-8),1
+14,Male,29,Doctor,6.0,6,30,8,Normal,120/80,70,8000,None,120,80,High Stress (6-8),1
+15,Male,29,Doctor,6.0,6,30,8,Normal,120/80,70,8000,None,120,80,High Stress (6-8),1
+16,Male,29,Doctor,6.0,6,30,8,Normal,120/80,70,8000,None,120,80,High Stress (6-8),1
+17,Female,29,Nurse,6.5,5,40,7,Normal,132/87,80,4000,Sleep Apnea,132,87,High Stress (6-8),1
+18,Male,29,Doctor,6.0,6,30,8,Normal,120/80,70,8000,Sleep Apnea,120,80,High Stress (6-8),1
+19,Female,29,Nurse,6.5,5,40,7,Normal,132/87,80,4000,Insomnia,132,87,High Stress (6-8),1
+20,Male,30,Doctor,7.6,7,75,6,Normal,120/80,70,8000,None,120,80,High Stress (6-8),1
+21,Male,30,Doctor,7.7,7,75,6,Normal,120/80,70,8000,None,120,80,High Stress (6-8),1
+22,Male,30,Doctor,7.7,7,75,6,Normal,120/80,70,8000,None,120,80,High Stress (6-8),1
+23,Male,30,Doctor,7.7,7,75,6,Normal,120/80,70,8000,None,120,80,High Stress (6-8),1
+24,Male,30,Doctor,7.7,7,75,6,Normal,120/80,70,8000,None,120,80,High Stress (6-8),1
+25,Male,30,Doctor,7.8,7,75,6,Normal,120/80,70,8000,None,120,80,High Stress (6-8),1
+26,Male,30,Doctor,7.9,7,75,6,Normal,120/80,70,8000,None,120,80,High Stress (6-8),1
+27,Male,30,Doctor,7.8,7,75,6,Normal,120/80,70,8000,None,120,80,High Stress (6-8),1
+28,Male,30,Doctor,7.9,7,75,6,Normal,120/80,70,8000,None,120,80,High Stress (6-8),1
+29,Male,30,Doctor,7.9,7,75,6,Normal,120/80,70,8000,None,120,80,High Stress (6-8),1
+30,Male,30,Doctor,7.9,7,75,6,Normal,120/80,70,8000,None,120,80,High Stress (6-8),1
+31,Female,30,Nurse,6.4,5,35,7,Normal,130/86,78,4100,Sleep Apnea,130,86,High Stress (6-8),1
+32,Female,30,Nurse,6.4,5,35,7,Normal,130/86,78,4100,Insomnia,130,86,High Stress (6-8),1
+33,Female,31,Nurse,7.9,8,75,4,Normal,117/76,69,6800,None,117,76,Low-Moderate Stress (3-5),0
+34,Male,31,Doctor,6.1,6,30,8,Normal,125/80,72,5000,None,125,80,High Stress (6-8),1
+35,Male,31,Doctor,7.7,7,75,6,Normal,120/80,70,8000,None,120,80,High Stress (6-8),1
+36,Male,31,Doctor,6.1,6,30,8,Normal,125/80,72,5000,None,125,80,High Stress (6-8),1
+37,Male,31,Doctor,6.1,6,30,8,Normal,125/80,72,5000,None,125,80,High Stress (6-8),1
+38,Male,31,Doctor,7.6,7,75,6,Normal,120/80,70,8000,None,120,80,High Stress (6-8),1
+39,Male,31,Doctor,7.6,7,75,6,Normal,120/80,70,8000,None,120,80,High Stress (6-8),1
+40,Male,31,Doctor,7.6,7,75,6,Normal,120/80,70,8000,None,120,80,High Stress (6-8),1
+41,Male,31,Doctor,7.7,7,75,6,Normal,120/80,70,8000,None,120,80,High Stress (6-8),1
+42,Male,31,Doctor,7.7,7,75,6,Normal,120/80,70,8000,None,120,80,High Stress (6-8),1
+43,Male,31,Doctor,7.7,7,75,6,Normal,120/80,70,8000,None,120,80,High Stress (6-8),1
+44,Male,31,Doctor,7.8,7,75,6,Normal,120/80,70,8000,None,120,80,High Stress (6-8),1
+45,Male,31,Doctor,7.7,7,75,6,Normal,120/80,70,8000,None,120,80,High Stress (6-8),1
+46,Male,31,Doctor,7.8,7,75,6,Normal,120/80,70,8000,None,120,80,High Stress (6-8),1
+47,Male,31,Doctor,7.7,7,75,6,Normal,120/80,70,8000,None,120,80,High Stress (6-8),1
+48,Male,31,Doctor,7.8,7,75,6,Normal,120/80,70,8000,None,120,80,High Stress (6-8),1
+49,Male,31,Doctor,7.7,7,75,6,Normal,120/80,70,8000,None,120,80,High Stress (6-8),1
+50,Male,31,Doctor,7.7,7,75,6,Normal,120/80,70,8000,Sleep Apnea,120,80,High Stress (6-8),1
+51,Male,32,Engineer,7.5,8,45,3,Normal,120/80,70,8000,None,120,80,Low-Moderate Stress (3-5),0
+52,Male,32,Engineer,7.5,8,45,3,Normal,120/80,70,8000,None,120,80,Low-Moderate Stress (3-5),0
+53,Male,32,Doctor,6.0,6,30,8,Normal,125/80,72,5000,None,125,80,High Stress (6-8),1
+54,Male,32,Doctor,7.6,7,75,6,Normal,120/80,70,8000,None,120,80,High Stress (6-8),1
+55,Male,32,Doctor,6.0,6,30,8,Normal,125/80,72,5000,None,125,80,High Stress (6-8),1
+56,Male,32,Doctor,6.0,6,30,8,Normal,125/80,72,5000,None,125,80,High Stress (6-8),1
+57,Male,32,Doctor,7.7,7,75,6,Normal,120/80,70,8000,None,120,80,High Stress (6-8),1
+58,Male,32,Doctor,6.0,6,30,8,Normal,125/80,72,5000,None,125,80,High Stress (6-8),1
+59,Male,32,Doctor,6.0,6,30,8,Normal,125/80,72,5000,None,125,80,High Stress (6-8),1
+60,Male,32,Doctor,7.7,7,75,6,Normal,120/80,70,8000,None,120,80,High Stress (6-8),1
+61,Male,32,Doctor,6.0,6,30,8,Normal,125/80,72,5000,None,125,80,High Stress (6-8),1
+62,Male,32,Doctor,6.0,6,30,8,Normal,125/80,72,5000,None,125,80,High Stress (6-8),1
+63,Male,32,Doctor,6.2,6,30,8,Normal,125/80,72,5000,None,125,80,High Stress (6-8),1
+64,Male,32,Doctor,6.2,6,30,8,Normal,125/80,72,5000,None,125,80,High Stress (6-8),1
+65,Male,32,Doctor,6.2,6,30,8,Normal,125/80,72,5000,None,125,80,High Stress (6-8),1
+66,Male,32,Doctor,6.2,6,30,8,Normal,125/80,72,5000,None,125,80,High Stress (6-8),1
+67,Male,32,Accountant,7.2,8,50,6,Normal,118/76,68,7000,None,118,76,High Stress (6-8),1
+68,Male,33,Doctor,6.0,6,30,8,Normal,125/80,72,5000,Insomnia,125,80,High Stress (6-8),1
+69,Female,33,Scientist,6.2,6,50,6,Overweight,128/85,76,5500,None,128,85,High Stress (6-8),1
+70,Female,33,Scientist,6.2,6,50,6,Overweight,128/85,76,5500,None,128,85,High Stress (6-8),1
+71,Male,33,Doctor,6.1,6,30,8,Normal,125/80,72,5000,None,125,80,High Stress (6-8),1
+72,Male,33,Doctor,6.1,6,30,8,Normal,125/80,72,5000,None,125,80,High Stress (6-8),1
+73,Male,33,Doctor,6.1,6,30,8,Normal,125/80,72,5000,None,125,80,High Stress (6-8),1
+74,Male,33,Doctor,6.1,6,30,8,Normal,125/80,72,5000,None,125,80,High Stress (6-8),1
+75,Male,33,Doctor,6.0,6,30,8,Normal,125/80,72,5000,None,125,80,High Stress (6-8),1
+76,Male,33,Doctor,6.0,6,30,8,Normal,125/80,72,5000,None,125,80,High Stress (6-8),1
+77,Male,33,Doctor,6.0,6,30,8,Normal,125/80,72,5000,None,125,80,High Stress (6-8),1
+78,Male,33,Doctor,6.0,6,30,8,Normal,125/80,72,5000,None,125,80,High Stress (6-8),1
+79,Male,33,Doctor,6.0,6,30,8,Normal,125/80,72,5000,None,125,80,High Stress (6-8),1
+80,Male,33,Doctor,6.0,6,30,8,Normal,125/80,72,5000,None,125,80,High Stress (6-8),1
+81,Female,34,Scientist,5.8,4,32,8,Overweight,131/86,81,5200,Sleep Apnea,131,86,High Stress (6-8),1
+82,Female,34,Scientist,5.8,4,32,8,Overweight,131/86,81,5200,Sleep Apnea,131,86,High Stress (6-8),1
+83,Male,35,Teacher,6.7,7,40,5,Overweight,128/84,70,5600,None,128,84,Low-Moderate Stress (3-5),0
+84,Male,35,Teacher,6.7,7,40,5,Overweight,128/84,70,5600,None,128,84,Low-Moderate Stress (3-5),0
+85,Male,35,Software Engineer,7.5,8,60,5,Normal,120/80,70,8000,None,120,80,Low-Moderate Stress (3-5),0
+86,Female,35,Accountant,7.2,8,60,4,Normal,115/75,68,7000,None,115,75,Low-Moderate Stress (3-5),0
+87,Male,35,Engineer,7.2,8,60,4,Normal,125/80,65,5000,None,125,80,Low-Moderate Stress (3-5),0
+88,Male,35,Engineer,7.2,8,60,4,Normal,125/80,65,5000,None,125,80,Low-Moderate Stress (3-5),0
+89,Male,35,Engineer,7.3,8,60,4,Normal,125/80,65,5000,None,125,80,Low-Moderate Stress (3-5),0
+90,Male,35,Engineer,7.3,8,60,4,Normal,125/80,65,5000,None,125,80,Low-Moderate Stress (3-5),0
+91,Male,35,Engineer,7.3,8,60,4,Normal,125/80,65,5000,None,125,80,Low-Moderate Stress (3-5),0
+92,Male,35,Engineer,7.3,8,60,4,Normal,125/80,65,5000,None,125,80,Low-Moderate Stress (3-5),0
+93,Male,35,Software Engineer,7.5,8,60,5,Normal,120/80,70,8000,None,120,80,Low-Moderate Stress (3-5),0
+94,Male,35,Lawyer,7.4,7,60,5,Obese,135/88,84,3300,Sleep Apnea,135,88,Low-Moderate Stress (3-5),0
+95,Female,36,Accountant,7.2,8,60,4,Normal,115/75,68,7000,Insomnia,115,75,Low-Moderate Stress (3-5),0
+96,Female,36,Accountant,7.1,8,60,4,Normal,115/75,68,7000,None,115,75,Low-Moderate Stress (3-5),0
+97,Female,36,Accountant,7.2,8,60,4,Normal,115/75,68,7000,None,115,75,Low-Moderate Stress (3-5),0
+98,Female,36,Accountant,7.1,8,60,4,Normal,115/75,68,7000,None,115,75,Low-Moderate Stress (3-5),0
+99,Female,36,Teacher,7.1,8,60,4,Normal,115/75,68,7000,None,115,75,Low-Moderate Stress (3-5),0
+100,Female,36,Teacher,7.1,8,60,4,Normal,115/75,68,7000,None,115,75,Low-Moderate Stress (3-5),0
+101,Female,36,Teacher,7.2,8,60,4,Normal,115/75,68,7000,None,115,75,Low-Moderate Stress (3-5),0
+102,Female,36,Teacher,7.2,8,60,4,Normal,115/75,68,7000,None,115,75,Low-Moderate Stress (3-5),0
+103,Female,36,Teacher,7.2,8,60,4,Normal,115/75,68,7000,None,115,75,Low-Moderate Stress (3-5),0
+104,Male,36,Teacher,6.6,5,35,7,Overweight,129/84,74,4800,Sleep Apnea,129,84,High Stress (6-8),1
+105,Female,36,Teacher,7.2,8,60,4,Normal,115/75,68,7000,Sleep Apnea,115,75,Low-Moderate Stress (3-5),0
+106,Male,36,Teacher,6.6,5,35,7,Overweight,129/84,74,4800,Insomnia,129,84,High Stress (6-8),1
+107,Female,37,Nurse,6.1,6,42,6,Overweight,126/83,77,4200,None,126,83,High Stress (6-8),1
+108,Male,37,Engineer,7.8,8,70,4,Normal,120/80,68,7000,None,120,80,Low-Moderate Stress (3-5),0
+109,Male,37,Engineer,7.8,8,70,4,Normal,120/80,68,7000,None,120,80,Low-Moderate Stress (3-5),0
+110,Male,37,Lawyer,7.4,8,60,5,Normal,130/85,68,8000,None,130,85,Low-Moderate Stress (3-5),0
+111,Female,37,Accountant,7.2,8,60,4,Normal,115/75,68,7000,None,115,75,Low-Moderate Stress (3-5),0
+112,Male,37,Lawyer,7.4,8,60,5,Normal,130/85,68,8000,None,130,85,Low-Moderate Stress (3-5),0
+113,Female,37,Accountant,7.2,8,60,4,Normal,115/75,68,7000,None,115,75,Low-Moderate Stress (3-5),0
+114,Male,37,Lawyer,7.4,8,60,5,Normal,130/85,68,8000,None,130,85,Low-Moderate Stress (3-5),0
+115,Female,37,Accountant,7.2,8,60,4,Normal,115/75,68,7000,None,115,75,Low-Moderate Stress (3-5),0
+116,Female,37,Accountant,7.2,8,60,4,Normal,115/75,68,7000,None,115,75,Low-Moderate Stress (3-5),0
+117,Female,37,Accountant,7.2,8,60,4,Normal,115/75,68,7000,None,115,75,Low-Moderate Stress (3-5),0
+118,Female,37,Accountant,7.2,8,60,4,Normal,115/75,68,7000,None,115,75,Low-Moderate Stress (3-5),0
+119,Female,37,Accountant,7.2,8,60,4,Normal,115/75,68,7000,None,115,75,Low-Moderate Stress (3-5),0
+120,Female,37,Accountant,7.2,8,60,4,Normal,115/75,68,7000,None,115,75,Low-Moderate Stress (3-5),0
+121,Female,37,Accountant,7.2,8,60,4,Normal,115/75,68,7000,None,115,75,Low-Moderate Stress (3-5),0
+122,Female,37,Accountant,7.2,8,60,4,Normal,115/75,68,7000,None,115,75,Low-Moderate Stress (3-5),0
+123,Female,37,Accountant,7.2,8,60,4,Normal,115/75,68,7000,None,115,75,Low-Moderate Stress (3-5),0
+124,Female,37,Accountant,7.2,8,60,4,Normal,115/75,68,7000,None,115,75,Low-Moderate Stress (3-5),0
+125,Female,37,Accountant,7.2,8,60,4,Normal,115/75,68,7000,None,115,75,Low-Moderate Stress (3-5),0
+126,Female,37,Nurse,7.5,8,60,4,Normal,120/80,70,8000,None,120,80,Low-Moderate Stress (3-5),0
+127,Male,38,Lawyer,7.3,8,60,5,Normal,130/85,68,8000,None,130,85,Low-Moderate Stress (3-5),0
+128,Female,38,Accountant,7.1,8,60,4,Normal,115/75,68,7000,None,115,75,Low-Moderate Stress (3-5),0
+129,Male,38,Lawyer,7.3,8,60,5,Normal,130/85,68,8000,None,130,85,Low-Moderate Stress (3-5),0
+130,Male,38,Lawyer,7.3,8,60,5,Normal,130/85,68,8000,None,130,85,Low-Moderate Stress (3-5),0
+131,Female,38,Accountant,7.1,8,60,4,Normal,115/75,68,7000,None,115,75,Low-Moderate Stress (3-5),0
+132,Male,38,Lawyer,7.3,8,60,5,Normal,130/85,68,8000,None,130,85,Low-Moderate Stress (3-5),0
+133,Male,38,Lawyer,7.3,8,60,5,Normal,130/85,68,8000,None,130,85,Low-Moderate Stress (3-5),0
+134,Female,38,Accountant,7.1,8,60,4,Normal,115/75,68,7000,None,115,75,Low-Moderate Stress (3-5),0
+135,Male,38,Lawyer,7.3,8,60,5,Normal,130/85,68,8000,None,130,85,Low-Moderate Stress (3-5),0
+136,Male,38,Lawyer,7.3,8,60,5,Normal,130/85,68,8000,None,130,85,Low-Moderate Stress (3-5),0
+137,Female,38,Accountant,7.1,8,60,4,Normal,115/75,68,7000,None,115,75,Low-Moderate Stress (3-5),0
+138,Male,38,Lawyer,7.1,8,60,5,Normal,130/85,68,8000,None,130,85,Low-Moderate Stress (3-5),0
+139,Female,38,Accountant,7.1,8,60,4,Normal,115/75,68,7000,None,115,75,Low-Moderate Stress (3-5),0
+140,Male,38,Lawyer,7.1,8,60,5,Normal,130/85,68,8000,None,130,85,Low-Moderate Stress (3-5),0
+141,Female,38,Accountant,7.1,8,60,4,Normal,115/75,68,7000,None,115,75,Low-Moderate Stress (3-5),0
+142,Male,38,Lawyer,7.1,8,60,5,Normal,130/85,68,8000,None,130,85,Low-Moderate Stress (3-5),0
+143,Female,38,Accountant,7.1,8,60,4,Normal,115/75,68,7000,None,115,75,Low-Moderate Stress (3-5),0
+144,Female,38,Accountant,7.1,8,60,4,Normal,115/75,68,7000,None,115,75,Low-Moderate Stress (3-5),0
+145,Male,38,Lawyer,7.1,8,60,5,Normal,130/85,68,8000,Sleep Apnea,130,85,Low-Moderate Stress (3-5),0
+146,Female,38,Lawyer,7.4,7,60,5,Obese,135/88,84,3300,Sleep Apnea,135,88,Low-Moderate Stress (3-5),0
+147,Male,39,Lawyer,7.2,8,60,5,Normal,130/85,68,8000,Insomnia,130,85,Low-Moderate Stress (3-5),0
+148,Male,39,Engineer,6.5,5,40,7,Overweight,132/87,80,4000,Insomnia,132,87,High Stress (6-8),1
+149,Female,39,Lawyer,6.9,7,50,6,Normal,128/85,75,5500,None,128,85,High Stress (6-8),1
+150,Female,39,Accountant,8.0,9,80,3,Normal,115/78,67,7500,None,115,78,Low-Moderate Stress (3-5),0
+151,Female,39,Accountant,8.0,9,80,3,Normal,115/78,67,7500,None,115,78,Low-Moderate Stress (3-5),0
+152,Male,39,Lawyer,7.2,8,60,5,Normal,130/85,68,8000,None,130,85,Low-Moderate Stress (3-5),0
+153,Male,39,Lawyer,7.2,8,60,5,Normal,130/85,68,8000,None,130,85,Low-Moderate Stress (3-5),0
+154,Male,39,Lawyer,7.2,8,60,5,Normal,130/85,68,8000,None,130,85,Low-Moderate Stress (3-5),0
+155,Male,39,Lawyer,7.2,8,60,5,Normal,130/85,68,8000,None,130,85,Low-Moderate Stress (3-5),0
+156,Male,39,Lawyer,7.2,8,60,5,Normal,130/85,68,8000,None,130,85,Low-Moderate Stress (3-5),0
+157,Male,39,Lawyer,7.2,8,60,5,Normal,130/85,68,8000,None,130,85,Low-Moderate Stress (3-5),0
+158,Male,39,Lawyer,7.2,8,60,5,Normal,130/85,68,8000,None,130,85,Low-Moderate Stress (3-5),0
+159,Male,39,Lawyer,7.2,8,60,5,Normal,130/85,68,8000,None,130,85,Low-Moderate Stress (3-5),0
+160,Male,39,Lawyer,7.2,8,60,5,Normal,130/85,68,8000,None,130,85,Low-Moderate Stress (3-5),0
+161,Male,39,Lawyer,7.2,8,60,5,Normal,130/85,68,8000,None,130,85,Low-Moderate Stress (3-5),0
+162,Female,40,Accountant,7.2,8,55,6,Normal,119/77,73,7300,None,119,77,High Stress (6-8),1
+163,Female,40,Accountant,7.2,8,55,6,Normal,119/77,73,7300,None,119,77,High Stress (6-8),1
+164,Male,40,Lawyer,7.9,8,90,5,Normal,130/85,68,8000,None,130,85,Low-Moderate Stress (3-5),0
+165,Male,40,Lawyer,7.9,8,90,5,Normal,130/85,68,8000,None,130,85,Low-Moderate Stress (3-5),0
+166,Male,41,Lawyer,7.6,8,90,5,Normal,130/85,70,8000,Insomnia,130,85,Low-Moderate Stress (3-5),0
+167,Male,41,Engineer,7.3,8,70,6,Normal,121/79,72,6200,None,121,79,High Stress (6-8),1
+168,Male,41,Lawyer,7.1,7,55,6,Overweight,125/82,72,6000,None,125,82,High Stress (6-8),1
+169,Male,41,Lawyer,7.1,7,55,6,Overweight,125/82,72,6000,None,125,82,High Stress (6-8),1
+170,Male,41,Lawyer,7.7,8,90,5,Normal,130/85,70,8000,None,130,85,Low-Moderate Stress (3-5),0
+171,Male,41,Lawyer,7.7,8,90,5,Normal,130/85,70,8000,None,130,85,Low-Moderate Stress (3-5),0
+172,Male,41,Lawyer,7.7,8,90,5,Normal,130/85,70,8000,None,130,85,Low-Moderate Stress (3-5),0
+173,Male,41,Lawyer,7.7,8,90,5,Normal,130/85,70,8000,None,130,85,Low-Moderate Stress (3-5),0
+174,Male,41,Lawyer,7.7,8,90,5,Normal,130/85,70,8000,None,130,85,Low-Moderate Stress (3-5),0
+175,Male,41,Lawyer,7.6,8,90,5,Normal,130/85,70,8000,None,130,85,Low-Moderate Stress (3-5),0
+176,Male,41,Lawyer,7.6,8,90,5,Normal,130/85,70,8000,None,130,85,Low-Moderate Stress (3-5),0
+177,Male,41,Lawyer,7.6,8,90,5,Normal,130/85,70,8000,None,130,85,Low-Moderate Stress (3-5),0
+178,Male,42,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Insomnia,130,85,High Stress (6-8),1
+179,Male,42,Lawyer,7.8,8,90,5,Normal,130/85,70,8000,None,130,85,Low-Moderate Stress (3-5),0
+180,Male,42,Lawyer,7.8,8,90,5,Normal,130/85,70,8000,None,130,85,Low-Moderate Stress (3-5),0
+181,Male,42,Lawyer,7.8,8,90,5,Normal,130/85,70,8000,None,130,85,Low-Moderate Stress (3-5),0
+182,Male,42,Lawyer,7.8,8,90,5,Normal,130/85,70,8000,None,130,85,Low-Moderate Stress (3-5),0
+183,Male,42,Lawyer,7.8,8,90,5,Normal,130/85,70,8000,None,130,85,Low-Moderate Stress (3-5),0
+184,Male,42,Lawyer,7.8,8,90,5,Normal,130/85,70,8000,None,130,85,Low-Moderate Stress (3-5),0
+185,Female,42,Teacher,6.8,6,45,7,Overweight,130/85,78,5000,Sleep Apnea,130,85,High Stress (6-8),1
+186,Female,42,Teacher,6.8,6,45,7,Overweight,130/85,78,5000,Sleep Apnea,130,85,High Stress (6-8),1
+187,Female,43,Teacher,6.7,7,45,4,Overweight,135/90,65,6000,Insomnia,135,90,Low-Moderate Stress (3-5),0
+188,Male,43,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia,130,85,High Stress (6-8),1
+189,Female,43,Teacher,6.7,7,45,4,Overweight,135/90,65,6000,Insomnia,135,90,Low-Moderate Stress (3-5),0
+190,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Insomnia,130,85,High Stress (6-8),1
+191,Female,43,Teacher,6.7,7,45,4,Overweight,135/90,65,6000,Insomnia,135,90,Low-Moderate Stress (3-5),0
+192,Male,43,Salesperson,6.4,6,45,7,Overweight,130/85,72,6000,Insomnia,130,85,High Stress (6-8),1
+193,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Insomnia,130,85,High Stress (6-8),1
+194,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Insomnia,130,85,High Stress (6-8),1
+195,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Insomnia,130,85,High Stress (6-8),1
+196,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Insomnia,130,85,High Stress (6-8),1
+197,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Insomnia,130,85,High Stress (6-8),1
+198,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Insomnia,130,85,High Stress (6-8),1
+199,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Insomnia,130,85,High Stress (6-8),1
+200,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Insomnia,130,85,High Stress (6-8),1
+201,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Insomnia,130,85,High Stress (6-8),1
+202,Male,43,Engineer,7.8,8,90,5,Normal,130/85,70,8000,Insomnia,130,85,Low-Moderate Stress (3-5),0
+203,Male,43,Engineer,7.8,8,90,5,Normal,130/85,70,8000,Insomnia,130,85,Low-Moderate Stress (3-5),0
+204,Male,43,Engineer,6.9,6,47,7,Normal,117/76,69,6800,None,117,76,High Stress (6-8),1
+205,Male,43,Engineer,7.6,8,75,4,Overweight,122/80,68,6800,None,122,80,Low-Moderate Stress (3-5),0
+206,Male,43,Engineer,7.7,8,90,5,Normal,130/85,70,8000,None,130,85,Low-Moderate Stress (3-5),0
+207,Male,43,Engineer,7.7,8,90,5,Normal,130/85,70,8000,None,130,85,Low-Moderate Stress (3-5),0
+208,Male,43,Engineer,7.7,8,90,5,Normal,130/85,70,8000,None,130,85,Low-Moderate Stress (3-5),0
+209,Male,43,Engineer,7.7,8,90,5,Normal,130/85,70,8000,None,130,85,Low-Moderate Stress (3-5),0
+210,Male,43,Engineer,7.8,8,90,5,Normal,130/85,70,8000,None,130,85,Low-Moderate Stress (3-5),0
+211,Male,43,Engineer,7.7,8,90,5,Normal,130/85,70,8000,None,130,85,Low-Moderate Stress (3-5),0
+212,Male,43,Engineer,7.8,8,90,5,Normal,130/85,70,8000,None,130,85,Low-Moderate Stress (3-5),0
+213,Male,43,Engineer,7.8,8,90,5,Normal,130/85,70,8000,None,130,85,Low-Moderate Stress (3-5),0
+214,Male,43,Engineer,7.8,8,90,5,Normal,130/85,70,8000,None,130,85,Low-Moderate Stress (3-5),0
+215,Male,43,Engineer,7.8,8,90,5,Normal,130/85,70,8000,None,130,85,Low-Moderate Stress (3-5),0
+216,Male,43,Engineer,7.8,8,90,5,Normal,130/85,70,8000,None,130,85,Low-Moderate Stress (3-5),0
+217,Male,43,Engineer,7.8,8,90,5,Normal,130/85,70,8000,None,130,85,Low-Moderate Stress (3-5),0
+218,Male,43,Engineer,7.8,8,90,5,Normal,130/85,70,8000,None,130,85,Low-Moderate Stress (3-5),0
+219,Male,43,Engineer,7.8,8,90,5,Normal,130/85,70,8000,Sleep Apnea,130,85,Low-Moderate Stress (3-5),0
+220,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Sleep Apnea,130,85,High Stress (6-8),1
+221,Female,44,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia,135,90,Low-Moderate Stress (3-5),0
+222,Male,44,Salesperson,6.4,6,45,7,Overweight,130/85,72,6000,Insomnia,130,85,High Stress (6-8),1
+223,Male,44,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia,130,85,High Stress (6-8),1
+224,Male,44,Salesperson,6.4,6,45,7,Overweight,130/85,72,6000,Insomnia,130,85,High Stress (6-8),1
+225,Female,44,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia,135,90,Low-Moderate Stress (3-5),0
+226,Male,44,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia,130,85,High Stress (6-8),1
+227,Female,44,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia,135,90,Low-Moderate Stress (3-5),0
+228,Male,44,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia,130,85,High Stress (6-8),1
+229,Female,44,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia,135,90,Low-Moderate Stress (3-5),0
+230,Male,44,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia,130,85,High Stress (6-8),1
+231,Female,44,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia,135,90,Low-Moderate Stress (3-5),0
+232,Male,44,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia,130,85,High Stress (6-8),1
+233,Female,44,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia,135,90,Low-Moderate Stress (3-5),0
+234,Male,44,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia,130,85,High Stress (6-8),1
+235,Female,44,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia,135,90,Low-Moderate Stress (3-5),0
+236,Male,44,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia,130,85,High Stress (6-8),1
+237,Male,44,Salesperson,6.4,6,45,7,Overweight,130/85,72,6000,Insomnia,130,85,High Stress (6-8),1
+238,Female,44,Teacher,6.5,7,45,4,Overweight,135/90,65,6000,Insomnia,135,90,Low-Moderate Stress (3-5),0
+239,Male,44,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia,130,85,High Stress (6-8),1
+240,Male,44,Salesperson,6.4,6,45,7,Overweight,130/85,72,6000,Insomnia,130,85,High Stress (6-8),1
+241,Female,44,Teacher,6.5,7,45,4,Overweight,135/90,65,6000,Insomnia,135,90,Low-Moderate Stress (3-5),0
+242,Male,44,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia,130,85,High Stress (6-8),1
+243,Male,44,Salesperson,6.4,6,45,7,Overweight,130/85,72,6000,Insomnia,130,85,High Stress (6-8),1
+244,Female,44,Teacher,6.5,7,45,4,Overweight,135/90,65,6000,Insomnia,135,90,Low-Moderate Stress (3-5),0
+245,Male,44,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia,130,85,High Stress (6-8),1
+246,Female,44,Teacher,6.5,7,45,4,Overweight,135/90,65,6000,Insomnia,135,90,Low-Moderate Stress (3-5),0
+247,Male,44,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia,130,85,High Stress (6-8),1
+248,Male,44,Engineer,6.8,7,45,7,Overweight,130/85,78,5000,Insomnia,130,85,High Stress (6-8),1
+249,Male,44,Salesperson,6.4,6,45,7,Overweight,130/85,72,6000,None,130,85,High Stress (6-8),1
+250,Male,44,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,None,130,85,High Stress (6-8),1
+251,Female,45,Teacher,6.8,7,30,6,Overweight,135/90,65,6000,Insomnia,135,90,High Stress (6-8),1
+252,Female,45,Teacher,6.8,7,30,6,Overweight,135/90,65,6000,Insomnia,135,90,High Stress (6-8),1
+253,Female,45,Teacher,6.5,7,45,4,Overweight,135/90,65,6000,Insomnia,135,90,Low-Moderate Stress (3-5),0
+254,Female,45,Teacher,6.5,7,45,4,Overweight,135/90,65,6000,Insomnia,135,90,Low-Moderate Stress (3-5),0
+255,Female,45,Teacher,6.5,7,45,4,Overweight,135/90,65,6000,Insomnia,135,90,Low-Moderate Stress (3-5),0
+256,Female,45,Teacher,6.5,7,45,4,Overweight,135/90,65,6000,Insomnia,135,90,Low-Moderate Stress (3-5),0
+257,Female,45,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia,135,90,Low-Moderate Stress (3-5),0
+258,Female,45,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia,135,90,Low-Moderate Stress (3-5),0
+259,Female,45,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia,135,90,Low-Moderate Stress (3-5),0
+260,Female,45,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia,135,90,Low-Moderate Stress (3-5),0
+261,Female,45,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia,135,90,Low-Moderate Stress (3-5),0
+262,Female,45,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,None,135,90,Low-Moderate Stress (3-5),0
+263,Female,45,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,None,135,90,Low-Moderate Stress (3-5),0
+264,Female,45,Manager,6.9,7,55,5,Overweight,125/82,75,5500,None,125,82,Low-Moderate Stress (3-5),0
+265,Male,48,Doctor,7.3,7,65,5,Obese,142/92,83,3500,Insomnia,142,92,Low-Moderate Stress (3-5),0
+266,Female,48,Nurse,5.9,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,140,95,High Stress (6-8),1
+267,Male,48,Doctor,7.3,7,65,5,Obese,142/92,83,3500,Insomnia,142,92,Low-Moderate Stress (3-5),0
+268,Female,49,Nurse,6.2,6,90,8,Overweight,140/95,75,10000,None,140,95,High Stress (6-8),1
+269,Female,49,Nurse,6.0,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,140,95,High Stress (6-8),1
+270,Female,49,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,140,95,High Stress (6-8),1
+271,Female,49,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,140,95,High Stress (6-8),1
+272,Female,49,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,140,95,High Stress (6-8),1
+273,Female,49,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,140,95,High Stress (6-8),1
+274,Female,49,Nurse,6.2,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,140,95,High Stress (6-8),1
+275,Female,49,Nurse,6.2,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,140,95,High Stress (6-8),1
+276,Female,49,Nurse,6.2,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,140,95,High Stress (6-8),1
+277,Male,49,Doctor,8.1,9,85,3,Obese,139/91,86,3700,Sleep Apnea,139,91,Low-Moderate Stress (3-5),0
+278,Male,49,Doctor,8.1,9,85,3,Obese,139/91,86,3700,Sleep Apnea,139,91,Low-Moderate Stress (3-5),0
+279,Female,50,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Insomnia,140,95,High Stress (6-8),1
+280,Female,50,Engineer,8.3,9,30,3,Normal,125/80,65,5000,None,125,80,Low-Moderate Stress (3-5),0
+281,Female,50,Nurse,6.0,6,90,8,Overweight,140/95,75,10000,None,140,95,High Stress (6-8),1
+282,Female,50,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,140,95,High Stress (6-8),1
+283,Female,50,Nurse,6.0,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,140,95,High Stress (6-8),1
+284,Female,50,Nurse,6.0,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,140,95,High Stress (6-8),1
+285,Female,50,Nurse,6.0,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,140,95,High Stress (6-8),1
+286,Female,50,Nurse,6.0,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,140,95,High Stress (6-8),1
+287,Female,50,Nurse,6.0,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,140,95,High Stress (6-8),1
+288,Female,50,Nurse,6.0,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,140,95,High Stress (6-8),1
+289,Female,50,Nurse,6.0,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,140,95,High Stress (6-8),1
+290,Female,50,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,140,95,High Stress (6-8),1
+291,Female,50,Nurse,6.0,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,140,95,High Stress (6-8),1
+292,Female,50,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,140,95,High Stress (6-8),1
+293,Female,50,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,140,95,High Stress (6-8),1
+294,Female,50,Nurse,6.0,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,140,95,High Stress (6-8),1
+295,Female,50,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,140,95,High Stress (6-8),1
+296,Female,50,Nurse,6.0,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,140,95,High Stress (6-8),1
+297,Female,50,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,140,95,High Stress (6-8),1
+298,Female,50,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,140,95,High Stress (6-8),1
+299,Female,51,Engineer,8.5,9,30,3,Normal,125/80,65,5000,None,125,80,Low-Moderate Stress (3-5),0
+300,Female,51,Engineer,8.5,9,30,3,Normal,125/80,65,5000,None,125,80,Low-Moderate Stress (3-5),0
+301,Female,51,Engineer,8.5,9,30,3,Normal,125/80,65,5000,None,125,80,Low-Moderate Stress (3-5),0
+302,Female,51,Engineer,8.5,9,30,3,Normal,125/80,65,5000,None,125,80,Low-Moderate Stress (3-5),0
+303,Female,51,Nurse,7.1,7,55,6,Normal,125/82,72,6000,None,125,82,High Stress (6-8),1
+304,Female,51,Nurse,6.0,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,140,95,High Stress (6-8),1
+305,Female,51,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,140,95,High Stress (6-8),1
+306,Female,51,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea,140,95,High Stress (6-8),1
+307,Female,52,Accountant,6.5,7,45,7,Overweight,130/85,72,6000,Insomnia,130,85,High Stress (6-8),1
+308,Female,52,Accountant,6.5,7,45,7,Overweight,130/85,72,6000,Insomnia,130,85,High Stress (6-8),1
+309,Female,52,Accountant,6.6,7,45,7,Overweight,130/85,72,6000,Insomnia,130,85,High Stress (6-8),1
+310,Female,52,Accountant,6.6,7,45,7,Overweight,130/85,72,6000,Insomnia,130,85,High Stress (6-8),1
+311,Female,52,Accountant,6.6,7,45,7,Overweight,130/85,72,6000,Insomnia,130,85,High Stress (6-8),1
+312,Female,52,Accountant,6.6,7,45,7,Overweight,130/85,72,6000,Insomnia,130,85,High Stress (6-8),1
+313,Female,52,Engineer,8.4,9,30,3,Normal,125/80,65,5000,None,125,80,Low-Moderate Stress (3-5),0
+314,Female,52,Engineer,8.4,9,30,3,Normal,125/80,65,5000,None,125,80,Low-Moderate Stress (3-5),0
+315,Female,52,Engineer,8.4,9,30,3,Normal,125/80,65,5000,None,125,80,Low-Moderate Stress (3-5),0
+316,Female,53,Engineer,8.3,9,30,3,Normal,125/80,65,5000,Insomnia,125,80,Low-Moderate Stress (3-5),0
+317,Female,53,Engineer,8.5,9,30,3,Normal,125/80,65,5000,None,125,80,Low-Moderate Stress (3-5),0
+318,Female,53,Engineer,8.5,9,30,3,Normal,125/80,65,5000,None,125,80,Low-Moderate Stress (3-5),0
+319,Female,53,Engineer,8.4,9,30,3,Normal,125/80,65,5000,None,125,80,Low-Moderate Stress (3-5),0
+320,Female,53,Engineer,8.4,9,30,3,Normal,125/80,65,5000,None,125,80,Low-Moderate Stress (3-5),0
+321,Female,53,Engineer,8.5,9,30,3,Normal,125/80,65,5000,None,125,80,Low-Moderate Stress (3-5),0
+322,Female,53,Engineer,8.4,9,30,3,Normal,125/80,65,5000,None,125,80,Low-Moderate Stress (3-5),0
+323,Female,53,Engineer,8.4,9,30,3,Normal,125/80,65,5000,None,125,80,Low-Moderate Stress (3-5),0
+324,Female,53,Engineer,8.5,9,30,3,Normal,125/80,65,5000,None,125,80,Low-Moderate Stress (3-5),0
+325,Female,53,Engineer,8.3,9,30,3,Normal,125/80,65,5000,None,125,80,Low-Moderate Stress (3-5),0
+326,Female,53,Engineer,8.5,9,30,3,Normal,125/80,65,5000,None,125,80,Low-Moderate Stress (3-5),0
+327,Female,53,Engineer,8.3,9,30,3,Normal,125/80,65,5000,None,125,80,Low-Moderate Stress (3-5),0
+328,Female,53,Engineer,8.5,9,30,3,Normal,125/80,65,5000,None,125,80,Low-Moderate Stress (3-5),0
+329,Female,53,Engineer,8.3,9,30,3,Normal,125/80,65,5000,None,125,80,Low-Moderate Stress (3-5),0
+330,Female,53,Engineer,8.5,9,30,3,Normal,125/80,65,5000,None,125,80,Low-Moderate Stress (3-5),0
+331,Female,53,Engineer,8.5,9,30,3,Normal,125/80,65,5000,None,125,80,Low-Moderate Stress (3-5),0
+332,Female,53,Engineer,8.4,9,30,3,Normal,125/80,65,5000,None,125,80,Low-Moderate Stress (3-5),0
+333,Female,54,Engineer,8.4,9,30,3,Normal,125/80,65,5000,None,125,80,Low-Moderate Stress (3-5),0
+334,Female,54,Engineer,8.4,9,30,3,Normal,125/80,65,5000,None,125,80,Low-Moderate Stress (3-5),0
+335,Female,54,Engineer,8.4,9,30,3,Normal,125/80,65,5000,None,125,80,Low-Moderate Stress (3-5),0
+336,Female,54,Engineer,8.4,9,30,3,Normal,125/80,65,5000,None,125,80,Low-Moderate Stress (3-5),0
+337,Female,54,Engineer,8.4,9,30,3,Normal,125/80,65,5000,None,125,80,Low-Moderate Stress (3-5),0
+338,Female,54,Engineer,8.4,9,30,3,Normal,125/80,65,5000,None,125,80,Low-Moderate Stress (3-5),0
+339,Female,54,Engineer,8.5,9,30,3,Normal,125/80,65,5000,None,125,80,Low-Moderate Stress (3-5),0
+340,Female,55,Nurse,8.1,9,75,4,Overweight,140/95,72,5000,Sleep Apnea,140,95,Low-Moderate Stress (3-5),0
+341,Female,55,Nurse,8.1,9,75,4,Overweight,140/95,72,5000,Sleep Apnea,140,95,Low-Moderate Stress (3-5),0
+342,Female,56,Doctor,8.2,9,90,3,Normal,118/75,65,10000,None,118,75,Low-Moderate Stress (3-5),0
+343,Female,56,Doctor,8.2,9,90,3,Normal,118/75,65,10000,None,118,75,Low-Moderate Stress (3-5),0
+344,Female,57,Nurse,8.1,9,75,3,Overweight,140/95,68,7000,None,140,95,Low-Moderate Stress (3-5),0
+345,Female,57,Nurse,8.2,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,140,95,Low-Moderate Stress (3-5),0
+346,Female,57,Nurse,8.2,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,140,95,Low-Moderate Stress (3-5),0
+347,Female,57,Nurse,8.2,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,140,95,Low-Moderate Stress (3-5),0
+348,Female,57,Nurse,8.2,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,140,95,Low-Moderate Stress (3-5),0
+349,Female,57,Nurse,8.2,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,140,95,Low-Moderate Stress (3-5),0
+350,Female,57,Nurse,8.1,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,140,95,Low-Moderate Stress (3-5),0
+351,Female,57,Nurse,8.1,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,140,95,Low-Moderate Stress (3-5),0
+352,Female,57,Nurse,8.1,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,140,95,Low-Moderate Stress (3-5),0
+353,Female,58,Nurse,8.0,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,140,95,Low-Moderate Stress (3-5),0
+354,Female,58,Nurse,8.0,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,140,95,Low-Moderate Stress (3-5),0
+355,Female,58,Nurse,8.0,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,140,95,Low-Moderate Stress (3-5),0
+356,Female,58,Nurse,8.0,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,140,95,Low-Moderate Stress (3-5),0
+357,Female,58,Nurse,8.0,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,140,95,Low-Moderate Stress (3-5),0
+358,Female,58,Nurse,8.0,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,140,95,Low-Moderate Stress (3-5),0
+359,Female,59,Nurse,8.0,9,75,3,Overweight,140/95,68,7000,None,140,95,Low-Moderate Stress (3-5),0
+360,Female,59,Nurse,8.1,9,75,3,Overweight,140/95,68,7000,None,140,95,Low-Moderate Stress (3-5),0
+361,Female,59,Nurse,8.2,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,140,95,Low-Moderate Stress (3-5),0
+362,Female,59,Nurse,8.2,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,140,95,Low-Moderate Stress (3-5),0
+363,Female,59,Nurse,8.2,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,140,95,Low-Moderate Stress (3-5),0
+364,Female,59,Nurse,8.2,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,140,95,Low-Moderate Stress (3-5),0
+365,Female,59,Nurse,8.0,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,140,95,Low-Moderate Stress (3-5),0
+366,Female,59,Nurse,8.0,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,140,95,Low-Moderate Stress (3-5),0
+367,Female,59,Nurse,8.1,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,140,95,Low-Moderate Stress (3-5),0
+368,Female,59,Nurse,8.0,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,140,95,Low-Moderate Stress (3-5),0
+369,Female,59,Nurse,8.1,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,140,95,Low-Moderate Stress (3-5),0
+370,Female,59,Nurse,8.1,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,140,95,Low-Moderate Stress (3-5),0
+371,Female,59,Nurse,8.0,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,140,95,Low-Moderate Stress (3-5),0
+372,Female,59,Nurse,8.1,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,140,95,Low-Moderate Stress (3-5),0
+373,Female,59,Nurse,8.1,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,140,95,Low-Moderate Stress (3-5),0
+374,Female,59,Nurse,8.1,9,75,3,Overweight,140/95,68,7000,Sleep Apnea,140,95,Low-Moderate Stress (3-5),0
