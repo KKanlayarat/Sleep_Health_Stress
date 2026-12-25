@@ -15,6 +15,8 @@ st.set_page_config(
 @st.cache_data
 def load_data():
     df = pd.read_csv("cleaned_sleep_data.csv")
+    # ป้องกัน Pandas ตีความคำว่า "None" ในคอลัมน์ Sleep Disorder เป็นค่าว่าง (NaN)
+    df["Sleep Disorder"] = df["Sleep Disorder"].fillna("None").astype(str)
     return df
 
 @st.cache_resource
@@ -130,10 +132,10 @@ with tab2:
     with st.form("prediction_form"):
         c1, c2, c3 = st.columns(3)
         with c1:
-            p_gender = st.selectbox("เพศ", sorted(df["Gender"].unique().tolist()))
+            p_gender = st.selectbox("เพศ", sorted(df["Gender"].astype(str).unique().tolist()))
             p_age = st.number_input("อายุ (ปี)", min_value=18, max_value=80, value=28)
             p_occ = st.selectbox("อาชีพ", occupations)
-            p_bmi = st.selectbox("กลุ่มดัชนีมวลกาย (BMI)", sorted(df["BMI Category"].unique().tolist()))
+            p_bmi = st.selectbox("กลุ่มดัชนีมวลกาย (BMI)", sorted(df["BMI Category"].astype(str).unique().tolist()))
         with c2:
             p_sleep_dur = st.slider("ชั่วโมงการนอนต่อวัน (ชม.)", 4.0, 10.0, 6.5, 0.1)
             p_sleep_qual = st.slider("คุณภาพการนอน (1=แย่มาก, 10=ดีมาก)", 1, 10, 6)
@@ -143,7 +145,7 @@ with tab2:
             p_hr = st.number_input("อัตราการเต้นหัวใจขณะพัก (bpm)", min_value=50, max_value=120, value=72)
             p_sys = st.number_input("ความดันโลหิตตัวบน (Systolic)", min_value=90, max_value=180, value=120)
             p_dia = st.number_input("ความดันโลหิตตัวล่าง (Diastolic)", min_value=60, max_value=120, value=80)
-            p_disorder = st.selectbox("ภาวะผิดปกติของการนอน", sorted(df["Sleep Disorder"].unique().tolist()))
+            p_disorder = st.selectbox("ภาวะผิดปกติของการนอน", sorted(df["Sleep Disorder"].fillna("None").astype(str).unique().tolist()))
 
         submitted = st.form_submit_button("🔍 ทำนายความเสี่ยงความเครียด")
 
