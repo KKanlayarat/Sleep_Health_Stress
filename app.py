@@ -3,7 +3,6 @@ import joblib
 import numpy as np
 import pandas as pd
 import plotly.express as px
-import plotly.graph_objects as go
 import streamlit as st
 
 # ==========================================
@@ -17,32 +16,40 @@ st.set_page_config(
 )
 
 # ==========================================
-# 2. การจัดการ Path และโหลดโมเดลอย่างปลอดภัย
+# 2. กำหนด Path โฟลเดอร์ปัจจุบัน
 # ==========================================
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-MODEL_FILENAME = "stress_model.pkl"
-MODEL_PATH = os.path.join(BASE_DIR, MODEL_FILENAME)
+MODEL_PATH = os.path.join(BASE_DIR, "stress_model.pkl")
+DATA_PATH = os.path.join(BASE_DIR, "cleaned_sleep_data.csv")
 
 
+# ==========================================
+# 3. ฟังก์ชันโหลดโมเดลอย่างปลอดภัย
+# ==========================================
 @st.cache_resource
 def load_model():
     if not os.path.exists(MODEL_PATH):
-        return None, f"ไม่พบไฟล์ `{MODEL_FILENAME}` ที่ตำแหน่ง: `{MODEL_PATH}`"
+        return None, f"ไม่พบไฟล์ `stress_model.pkl` ที่: `{MODEL_PATH}`"
     try:
-        model = joblib.load(MODEL_PATH)
-        return model, None
+        loaded_model = joblib.load(MODEL_PATH)
+        return loaded_model, None
     except Exception as e:
-        return None, f"พบไฟล์แล้ว แต่โหลดโมเดลไม่สำเร็จ ({type(e).__name__}: {e})"
+        return None, f"พบไฟล์แล้ว แต่โหลดไม่สำเร็จ ({type(e).__name__}: {e})"
 
-
-model, model_error = load_model()
 
 # ==========================================
-# 3. ฟังก์ชันโหลด/สร้างข้อมูลตัวอย่างสำหรับแสดงผล Dashboard
+# 4. ฟังก์ชันโหลดข้อมูล (CSV จริง หรือข้อมูลจำลองสำรอง)
 # ==========================================
 @st.cache_data
-def load_demo_data():
-    # ข้อมูลจำลองสำหรับแสดงผลกราฟและ KPI กรณีไม่มีไฟล์ CSV แยก
+def load_data():
+    if os.path.exists(DATA_PATH):
+        try:
+            df_real = pd.read_csv(DATA_PATH)
+            return df_real, "cleaned_sleep_data.csv"
+        except Exception:
+            pass
+
+    # ข้อมูลจำลองสำรองกรณีไม่มีไฟล์ CSV หรืออ่านไม่ได้
     np.random.seed(42)
     n = 374
     occupations = [
@@ -53,7 +60,7 @@ def load_demo_data():
     bmi_cats = ["Normal", "Overweight", "Obese"]
     sleep_disorders = ["None", "Sleep Apnea", "Insomnia"]
 
-    df = pd.DataFrame({
+    df_demo = pd.DataFrame({
         "Gender": np.random.choice(genders, n),
         "Age": np.random.randint(27, 60, n),
         "Occupation": np.random.choice(occupations, n),
@@ -66,7 +73,7 @@ def load_demo_data():
         "Daily Steps": np.random.randint(3000, 10001, n),
         "Sleep Disorder": np.random.choice(sleep_disorders, n, p=[0.58, 0.21, 0.21]),
     })
-    return df
+    return df_demo, "ข้อมูลจำลอง (Demo Data)"
 
 
-df = load_demo_data()
+model, model_error
