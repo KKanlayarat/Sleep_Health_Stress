@@ -76,4 +76,4 @@ def load_data():
     return df_demo, "ข้อมูลจำลอง (Demo Data)"
 
 
-model, model_error
+model, model_error = load_model()
